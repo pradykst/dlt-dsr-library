@@ -5,7 +5,6 @@ import { usePathname } from "next/navigation";
 import { useEffect, useState } from "react";
 import { BookOpen, Home, Menu, MessageSquareText, Network, X } from "lucide-react";
 
-import { NATIVE_OKF_EVALUATION_SURVEY_URL } from "@/src/native-okf/shared/public-links";
 import { CANONICAL_ROUTES } from "@/src/native-okf/shared/routes";
 
 const nav = [
@@ -70,15 +69,6 @@ export function SiteHeader() {
               </Link>
             );
           })}
-          <a
-            href={NATIVE_OKF_EVALUATION_SURVEY_URL}
-            target="_blank"
-            rel="noopener noreferrer"
-            aria-label="Give feedback in the external evaluation survey; opens in a new tab"
-            className="inline-flex shrink-0 items-center gap-1.5 border border-transparent px-3 py-2 transition hover:border-line hover:bg-white hover:text-ink focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-blue focus-visible:ring-offset-2"
-          >
-            <span className="leading-5">Give feedback {"\u2197"}</span>
-          </a>
         </nav>
 
         {/* Mobile Toggle */}
@@ -123,16 +113,6 @@ export function SiteHeader() {
                 </Link>
               );
             })}
-            <a
-              href={NATIVE_OKF_EVALUATION_SURVEY_URL}
-              target="_blank"
-              rel="noopener noreferrer"
-              aria-label="Give feedback in the external evaluation survey; opens in a new tab"
-              onClick={() => setIsOpen(false)}
-              className="flex items-center gap-2.5 border border-transparent px-3 py-2.5 text-ink transition hover:border-line hover:bg-white focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-blue"
-            >
-              <span className="leading-5">Give feedback {"\u2197"}</span>
-            </a>
           </nav>
         </div>
       )}

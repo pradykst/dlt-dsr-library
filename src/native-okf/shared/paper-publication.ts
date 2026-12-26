@@ -13,14 +13,14 @@ export interface PaperPublication {
   label: "DOI" | "Publication";
   href?: string;
   text: string;
-  githubHref?: string;
+  sourceHref?: string;
 }
 
 /** The native record links to that paper's individual design-knowledge records. */
-export function designKnowledgeGithubHref(record: Pick<PublicationRecord, "id" | "filePath">): string | undefined {
+export function designKnowledgeSourceHref(record: Pick<PublicationRecord, "id" | "filePath">): string | undefined {
   const path = record.filePath.replaceAll("\\", "/");
   if (path !== `${record.id}.md` || !/^papers\/[^/]+\.md$/u.test(path) || /(?:^|\/)\.\.?\//u.test(path)) return undefined;
-  return `https://github.com/pradykst/dlt-dsr-library/blob/f60130386233cea97abd1227cddca651bc9e5747/knowledge/okf/${path.split("/").map(encodeURIComponent).join("/")}`;
+  return `/source/papers/${encodeURIComponent(record.id.slice("papers/".length))}`;
 }
 
 function externalPublication(value: unknown): string | undefined {
@@ -49,6 +49,6 @@ export function resolvePaperPublication(record: PublicationRecord): PaperPublica
     label: doi ? "DOI" : "Publication",
     ...(href ? { href } : {}),
     text: doi ? doi.replace("https://doi.org/", "") : href ? "View publication" : "Publication link unavailable",
-    githubHref: designKnowledgeGithubHref(record),
+    sourceHref: designKnowledgeSourceHref(record),
   };
 }

@@ -46,10 +46,10 @@ test("desktop, mobile, and footer navigation use the approved public labels", as
   assert.match(footer, /label: "Chat"/u);
   assert.doesNotMatch(footer, /label: "Chat access"/u);
   assert.doesNotMatch(footer, /Universität Leipzig research context/u);
-  for (const item of [header, footer]) {
-    assert.match(item, /target="_blank"/u);
-    assert.match(item, /rel="noopener noreferrer"/u);
-  }
+  assert.doesNotMatch(header, /target="_blank"/u);
+  assert.match(footer, /Research archive/u);
+  assert.match(footer, /target="_blank"/u);
+  assert.match(footer, /rel="noopener noreferrer"/u);
 });
 
 test("homepage uses the approved hero and removes superseded public sections", async () => {

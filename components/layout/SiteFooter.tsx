@@ -1,6 +1,6 @@
+import { researchArchiveUrl } from "@/src/native-okf/shared/public-links";
 import Link from "next/link";
 
-import { NATIVE_OKF_EVALUATION_SURVEY_URL } from "@/src/native-okf/shared/public-links";
 import { CANONICAL_ROUTES } from "@/src/native-okf/shared/routes";
 
 const footerLinks = [
@@ -11,6 +11,7 @@ const footerLinks = [
 ];
 
 export function SiteFooter() {
+  const archive = researchArchiveUrl(process.env.RESEARCH_ARCHIVE_URL);
   return (
     <footer className="border-t border-line bg-white/45">
       <div className="mx-auto grid max-w-7xl gap-5 px-4 py-7 text-xs text-muted sm:px-6 md:grid-cols-[minmax(0,1fr)_auto] md:items-end lg:px-8">
@@ -28,15 +29,7 @@ export function SiteFooter() {
               {link.label}
             </Link>
           ))}
-          <a
-            href={NATIVE_OKF_EVALUATION_SURVEY_URL}
-            target="_blank"
-            rel="noopener noreferrer"
-            aria-label="Open the external evaluation survey in a new tab"
-            className="transition hover:text-ink focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-blue focus-visible:ring-offset-2"
-          >
-            Evaluation survey {"\u2197"}
-          </a>
+          {archive && <a className="hover:text-ink" href={archive} target="_blank" rel="noopener noreferrer">Research archive ↗</a>}
         </nav>
       </div>
     </footer>

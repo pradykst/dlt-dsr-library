@@ -32,8 +32,6 @@ import {
   compactNativeOkfConversationStateForRequest,
   parseNativeOkfConversationState,
 } from "../../shared/conversation-state.ts";
-import { shouldShowNativeOkfEvaluationCallout } from "../../shared/evaluation-onboarding.ts";
-import { NATIVE_OKF_EVALUATION_SURVEY_URL } from "../../shared/public-links.ts";
 import {
   findNativeOkfScopePaper,
   addNativeOkfScopePaper,
@@ -204,7 +202,6 @@ export function ChatWorkbench({
    */
   const [notice, setNotice] = useState<string | null>(null);
   const [startersOpen, setStartersOpen] = useState(true);
-  const [surveyCalloutDismissed, setSurveyCalloutDismissed] = useState(false);
   const nextId = useRef(1);
   const requestController = useRef<AbortController | null>(null);
   const inputRef = useRef<HTMLTextAreaElement | null>(null);
@@ -540,7 +537,6 @@ export function ChatWorkbench({
     nextId.current = 1;
     setEntries([]);
     setStartersOpen(true);
-    setSurveyCalloutDismissed(false);
     setMentionState(null);
     setCommandPickerOpen(false);
     updateComposer("");
@@ -555,10 +551,6 @@ export function ChatWorkbench({
     setStartersOpen(false);
     inputRef.current?.focus();
   }
-
-  const hasSubstantiveResponse = shouldShowNativeOkfEvaluationCallout(
-    entries.flatMap((entry) => entry.response ? [entry.response] : []),
-  );
 
   const openFullChatHref = scope.type === "papers"
     ? `${NATIVE_OKF_PUBLIC_ROUTES.chat}?paper=${
@@ -708,44 +700,6 @@ export function ChatWorkbench({
             </>
           )}
 
-          {hasSubstantiveResponse && !surveyCalloutDismissed && variant !== "drawer" ? (
-            <aside
-              aria-labelledby="native-okf-evaluation-callout-title"
-              className="rounded-xl border border-blue/20 bg-blue/5 px-4 py-4"
-            >
-              <div className="flex flex-wrap items-start justify-between gap-3">
-                <div className="max-w-3xl">
-                  <h2
-                    id="native-okf-evaluation-callout-title"
-                    className="text-sm font-semibold text-ink"
-                  >
-                    Help evaluate the library
-                  </h2>
-                  <p className="mt-1 text-xs leading-5 text-slate-700 sm:text-sm">
-                    After exploring the papers and design knowledge assistant, share your
-                    feedback in the anonymous 5–8 minute evaluation survey.
-                  </p>
-                  <a
-                    href={NATIVE_OKF_EVALUATION_SURVEY_URL}
-                    target="_blank"
-                    rel="noopener noreferrer"
-                    aria-label="Open the anonymous evaluation survey in a new tab"
-                    className="mt-2 inline-block text-sm font-semibold text-blue underline underline-offset-4 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-blue"
-                  >
-                    Open evaluation survey ↗
-                  </a>
-                </div>
-                <button
-                  type="button"
-                  onClick={() => setSurveyCalloutDismissed(true)}
-                  aria-label="Dismiss evaluation survey invitation"
-                  className="text-xs font-semibold text-muted underline underline-offset-4 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-blue"
-                >
-                  Dismiss
-                </button>
-              </div>
-            </aside>
-          ) : null}
           {pending ? (
             <div
               role="status"

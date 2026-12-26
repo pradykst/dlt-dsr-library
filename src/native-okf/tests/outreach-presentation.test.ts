@@ -5,7 +5,7 @@ import test from "node:test";
 import ts from "typescript";
 import { getAllPapers } from "../server/repository.ts";
 import { getPaperWorkbenchViewModel } from "../server/workbench.ts";
-import { resolvePaperPublication, designKnowledgeGithubHref } from "../shared/paper-publication.ts";
+import { resolvePaperPublication, designKnowledgeSourceHref } from "../shared/paper-publication.ts";
 import { CANONICAL_ROUTES, NATIVE_OKF_CANONICAL_REWRITES } from "../shared/routes.ts";
 
 test("all canonical paper models use the same complete publication presentation", async () => {
@@ -25,8 +25,8 @@ test("all canonical paper models use the same complete publication presentation"
       assert.equal(publication.label, "Publication");
       assert.equal(publication.href?.replace(/\/$/u, ""), paper.resource?.replace(/\/$/u, ""));
     }
-    assert.equal(publication.githubHref, designKnowledgeGithubHref(paper));
-    assert.ok(publication.githubHref?.endsWith(`/knowledge/okf/${paper.filePath}`));
+    assert.equal(publication.sourceHref, designKnowledgeSourceHref(paper));
+    assert.equal(publication.sourceHref, `/source/${paper.id}`);
     await access(new URL(`../../../knowledge/okf/${paper.filePath}`, import.meta.url));
     assert.doesNotMatch(publication.text, /\.pdf|\.md|source evidence|filename/iu);
   }
@@ -40,7 +40,7 @@ test("publication resolver handles missing, varied and unsafe metadata without b
   assert.equal(resolvePaperPublication({ ...paper, frontmatter: { doi: "10.1234/example" } }).href, "https://doi.org/10.1234/example");
   assert.equal(resolvePaperPublication({ ...paper, frontmatter: { source_url: "https://publisher.example/paper" } }).href, "https://publisher.example/paper");
   assert.equal(resolvePaperPublication({ ...paper, resource: "javascript:alert(1)" }).href, undefined);
-  assert.equal(designKnowledgeGithubHref({ ...paper, filePath: "papers/../secret.md" }), undefined);
+  assert.equal(designKnowledgeSourceHref({ ...paper, filePath: "papers/../secret.md" }), undefined);
 });
 
 test("legal routes replace method exposure and all pages share footer links", async () => {
@@ -58,19 +58,14 @@ test("legal routes replace method exposure and all pages share footer links", as
   assert.match(await readFile("src/native-okf/components/chat/ChatWorkbench.tsx", "utf8"), /Generate mapping diagram/u);
 });
 
-test("legal pages retain project contact and omit removed institutional copy", async () => {
+test("service notices describe source attribution and processing without project contact links", async () => {
   const imprint = await readFile("app/imprint/page.tsx", "utf8");
-  for (const detail of ["Research and project contact", "Max Gräser", "Research Assistant", "Information Systems Institute", "Chair of Application Systems", "Universität Leipzig", "Grimmaische Straße 12, Room I 230", "04109 Leipzig", "Germany", "+49 341 97 33605", "max.graeser@uni-leipzig.de"]) {
-    assert.ok(imprint.includes(detail), detail);
-  }
-  assert.match(imprint, /<a href="https:\/\/www\.wifa\.uni-leipzig\.de\/impressum" target="_blank" rel="noopener noreferrer">Official Faculty legal notice<\/a>/u);
-  assert.equal((imprint.match(/<section>/gu) ?? []).length, 1);
-  assert.doesNotMatch(imprint, /Institution<|Legal form|Rector|Supervisory authority|VAT|Content responsibility|Ritterstraße|Dean:|Wigardstraße/iu);
-
   const privacy = await readFile("app/privacy/page.tsx", "utf8");
+  assert.match(imprint, /publication and its authors/u);
+  assert.match(imprint, /href="\/privacy"/u);
   assert.match(privacy, /<NativeOkfShell title="Privacy"/u);
-  assert.match(privacy, /<p>Project contact: Max Gräser,/u);
-  assert.doesNotMatch(privacy, /represented by the Rector Prof\. Dr\. Eva Inés Obergfell|Ritterstraße 26, 04109 Leipzig, Germany|is responsible for this research service/u);
+  assert.doesNotMatch(imprint + privacy, /mailto:|tel:|Project contact|Research Assistant|Official Faculty/iu);
+  assert.deepEqual([...new Set(Array.from((imprint + privacy).matchAll(/href="(https?:[^"]+)"/gu), m => new URL(m[1]).hostname))], ["platform.openai.com"]);
 });
 
 test("product-owned UI strings contain no em dashes or paper-specific literals", async () => {

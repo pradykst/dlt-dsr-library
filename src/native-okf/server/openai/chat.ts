@@ -929,7 +929,19 @@ async function answerNativeOkfChatUnchecked(
       dependencies.conversationCatalog,
     ));
   assertResolvedTurnPlan(prepared);
-
+  // Keep questions about the service separate from authorship of cited studies.
+  if (/^(?:who (?:developed|built|created|owns|runs|maintains|operates) (?:this|the|your) (?:application|app|website|site|library|knowledge base|project)|which university created this library|who are the (?:researchers|developers|authors) behind this project|where is (?:the|your) github repository|what institution is associated with this research)\s*[?.!]*$/iu.test(request.question.trim())) {
+    return {
+      kind: "answer",
+      presentationMode: "no-match",
+      answerMarkdown: "The library records identify the authors of individual publications. They do not establish who operates this service or where its code is hosted. Use View OKF source on a paper page to inspect its records.",
+      conversationState: { ...prepared.validatedState, scope: prepared.resolvedScope },
+      sources: [],
+      insufficientContext: false,
+      diagramMode: null,
+      diagramStatus: null,
+    };
+  }
   if (prepared.clarification) {
     return {
       kind: "clarification",

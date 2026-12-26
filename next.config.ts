@@ -32,6 +32,7 @@ const nextConfig: NextConfig = {
     "/library": tracedOkfBundle,
     "/chat": tracedOkfBundle,
     "/papers/**": tracedOkfBundle,
+    "/source/**": tracedOkfBundle,
     "/concepts/**": tracedOkfBundle,
     "/sitemap.xml": tracedOkfBundle,
     "/native-okf": tracedOkfBundle,
@@ -47,6 +48,8 @@ const nextConfig: NextConfig = {
   async rewrites() {
     return {
       beforeFiles: [
+        // Retired diagnostics expose provider hosts and raw backend errors.
+        { source: "/api/health/:probe(db|llm)", destination: "/api/native-okf/retired" },
         ...LEGACY_API_BLOCK_REWRITES,
         ...NATIVE_OKF_CANONICAL_REWRITES,
         ...LEGACY_UNAVAILABLE_REWRITES,

@@ -136,7 +136,7 @@ export function ReleaseHomepage({ viewModel }: { viewModel: ReleaseHomeViewModel
       <section className="mx-auto max-w-7xl px-4 pb-12 sm:px-6 sm:pb-16 lg:px-8">
         <aside className="rounded-2xl border border-amber-200 bg-amber-50 px-5 py-4 text-sm leading-6 text-amber-950">
           <strong>Research notice.</strong>{" "}
-          This research prototype is undergoing knowledge-curation and researcher evaluation.
+          This research prototype covers a curated selection of DLT studies.
           Generated responses should be checked against the cited design knowledge and original publications.
         </aside>
       </section>

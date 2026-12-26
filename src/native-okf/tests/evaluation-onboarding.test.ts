@@ -18,7 +18,7 @@ import {
   paperMapStarterQuestion,
   validateDistinctGuidedPapers,
 } from "../shared/guided-starters.ts";
-import { NATIVE_OKF_EVALUATION_SURVEY_URL } from "../shared/public-links.ts";
+import { researchArchiveUrl } from "../shared/public-links.ts";
 
 const root = process.cwd();
 
@@ -224,34 +224,15 @@ test("evaluation callout requires a substantive text or diagram answer", () => {
   );
 });
 
-test("survey URL is centralized and external links are safe and untracked", async () => {
-  assert.equal(
-    NATIVE_OKF_EVALUATION_SURVEY_URL,
-    "https://www.soscisurvey.de/dlt-library-evaluation/",
-  );
-  assert.equal(new URL(NATIVE_OKF_EVALUATION_SURVEY_URL).search, "");
-  const paths = [
-    "src/native-okf/shared/public-links.ts",
-    "components/layout/SiteHeader.tsx",
-    "components/layout/SiteFooter.tsx",
-    "src/native-okf/components/chat/ChatWorkbench.tsx",
-  ];
-  const sources = await Promise.all(paths.map(source));
-  assert.equal(
-    sources.reduce(
-      (count, item) => count + (item.match(/https:\/\/www\.soscisurvey\.de\/dlt-library-evaluation\//gu)?.length ?? 0),
-      0,
-    ),
-    1,
-  );
-  for (const item of sources.slice(1)) {
-    assert.match(item, /NATIVE_OKF_EVALUATION_SURVEY_URL/u);
-    assert.match(item, /target="_blank"/u);
-    assert.match(item, /rel="noopener noreferrer"/u);
+test("only public archive routes are accepted", () => {
+  for (const value of [undefined, "", "https://figshare.com/s/token", "https://figshare.com/articles/1?token=x", "https://figshare.com.example.org/articles/1"]) {
+    assert.equal(researchArchiveUrl(value), undefined);
   }
+  const item = "https://figshare.com/articles/software/Example/12345";
+  assert.equal(researchArchiveUrl(item), item);
 });
 
-test("public navigation keeps feedback and excludes the removed Method page", async () => {
+test("public navigation omits survey links and excludes the removed Method page", async () => {
   const header = await source("components/layout/SiteHeader.tsx");
   const footer = await source("components/layout/SiteFooter.tsx");
   await assert.rejects(source("src/native-okf/components/release/ReleaseMethod.tsx"), { code: "ENOENT" });
@@ -259,10 +240,9 @@ test("public navigation keeps feedback and excludes the removed Method page", as
     "Home",
     "Library",
     "Chat",
-    "Give feedback",
   ]) assert.match(header, new RegExp(label, "u"));
   assert.doesNotMatch(header, />\s*Admin(?:istrator)?\s*</u);
-  assert.match(footer, /Evaluation survey/u);
+  assert.doesNotMatch(header + footer, /Evaluation survey|Give feedback/iu);
   assert.doesNotMatch(header, />\s*Method\s*</u);
   assert.doesNotMatch(footer, />\s*Method\s*</u);
 });

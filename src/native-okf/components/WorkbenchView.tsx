@@ -249,8 +249,8 @@ export function WorkbenchView({
                 { label: publication.label, value: publication.href
                   ? <a href={publication.href} target="_blank" rel="noopener noreferrer" className="break-all text-blue underline">{publication.text}</a>
                   : publication.text },
-                { label: "Design knowledge", value: publication.githubHref
-                  ? <a href={publication.githubHref} target="_blank" rel="noopener noreferrer" className="text-blue underline">View design knowledge on GitHub</a>
+                { label: "Design knowledge", value: publication.sourceHref
+                  ? <Link href={publication.sourceHref} className="text-blue underline">View OKF source</Link>
                   : "Design knowledge link unavailable" },
               ] : [])]} />
               {concept.tags.length > 0 ? (

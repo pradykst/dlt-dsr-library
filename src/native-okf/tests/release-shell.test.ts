@@ -124,7 +124,7 @@ test("homepage presents the research hero, canonical actions, and notice", async
   assert.match(homepage, /CANONICAL_ROUTES\.chat/u);
   assert.match(
     homepage,
-    /This research prototype is undergoing knowledge-curation and researcher evaluation\./u,
+    /This research prototype covers a curated selection of DLT studies\./u,
   );
   assert.match(
     homepage,
@@ -190,7 +190,7 @@ test("global header and footer expose only the intended public navigation", asyn
   for (const label of ["Home", "Library", "Chat"]) {
     assert.match(header, new RegExp(`label: "${label}"`, "u"));
   }
-  assert.match(header, /Give feedback/u);
+  assert.doesNotMatch(header, /Give feedback/u);
   assert.match(header, /aria-controls="public-mobile-navigation"/u);
   assert.match(header, /aria-expanded=\{isOpen\}/u);
   assert.match(footer, /Imprint/u);
@@ -214,15 +214,15 @@ test("global header and footer expose only the intended public navigation", asyn
   assert.equal(combined.includes("CANONICAL_ROUTES.admin"), false);
 });
 
-test("legal pages provide institutional contact and operational privacy", async () => {
+test("service notices explain publication credit and operational privacy", async () => {
   const privacy = await source("app/privacy/page.tsx");
   const imprint = await source("app/imprint/page.tsx");
   assert.match(privacy, /OpenAI/);
   assert.match(privacy, /session storage/);
   assert.match(privacy, /operational|Operational/);
-  assert.match(imprint, /https:\/\/www\.wifa\.uni-leipzig\.de\/impressum/u);
-  assert.match(imprint, /Research and project contact/u);
-  assert.match(imprint, /max.graeser@uni-leipzig.de/);
+  assert.match(imprint, /Preserve source citations/u);
+  assert.match(privacy, /moderation API/u);
+  assert.match(privacy, /data protection authority/u);
 });
 
 test("sitemap source includes canonical public records and excludes private routes", async () => {
