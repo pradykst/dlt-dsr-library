@@ -3,7 +3,7 @@ type: paper
 title: "Designing the future of bond markets: Reducing transaction costs through tokenization"
 description: "Using a transaction-cost-theory lens, the paper identifies seven meta-requirements and derives five design objectives for an Ethereum-based bond prototype, from which it formulates five design principles for blockchain-based bond markets: apply modular design, exploit multi-token standards, automate on-chain payouts, restrict forced-transfer functions to regulators, and implement smart-contract-based crypto securities registers."
 resource: "https://doi.org/10.1007/s12525-025-00753-3"
-authors: "David Cisar, Benjamin Schellinger, Jens-Christian Stoetzer, Vincent Gramlich, Tobias Guggenberger, Nils Urbach, Florian Lennart Weiss"
+authors: "David Cisar, Benjamin Schellinger, Jens-Christian Stoetzer, Nils Urbach, Florian Lennart Weiss, Vincent Gramlich, Tobias Guggenberger"
 year: 2025
 venue: "Electronic Markets 35:9 (2025)"
 methodology: "Design science research; transaction-cost-theory lens; Ethereum prototype; derivation of meta-requirements, design objectives and principles."
@@ -22,7 +22,7 @@ timestamp: '2026-08-05T00:00:00+00:00'
 
 # Designing the future of bond markets: Reducing transaction costs through tokenization
 
-**Authors:** David Cisar, Benjamin Schellinger, Jens-Christian Stoetzer, Vincent Gramlich, Tobias Guggenberger, Nils Urbach, Florian Lennart Weiss  
+**Authors:** David Cisar, Benjamin Schellinger, Jens-Christian Stoetzer, Nils Urbach, Florian Lennart Weiss, Vincent Gramlich, Tobias Guggenberger  
 **Venue:** Electronic Markets 35:9 (2025)  
 **Link:** https://doi.org/10.1007/s12525-025-00753-3
 
@@ -72,6 +72,6 @@ The *output knowledge* of this project is captured as the atomic design-knowledg
 * [Design principle DP5: Implement smart-contract-based crypto securities registers](../design-knowledge/bond-markets-tokenization-tac-dp5.md) - Implement a crypto securities register (CSR) within a smart contract for digitally tokenized bearer bonds, disrupting the traditional custodian chain and accelerating settlement.
 
 # Citations
-[1] David Cisar, Benjamin Schellinger, Jens-Christian Stoetzer, Vincent Gramlich, Tobias Guggenberger, Nils Urbach, Florian Lennart Weiss. Designing the future of bond markets: Reducing transaction costs through tokenization. Electronic Markets 35:9 (2025). https://doi.org/10.1007/s12525-025-00753-3
+[1] David Cisar, Benjamin Schellinger, Jens-Christian Stoetzer, Nils Urbach, Florian Lennart Weiss, Vincent Gramlich, Tobias Guggenberger. Designing the future of bond markets: Reducing transaction costs through tokenization. Electronic Markets 35:9 (2025). https://doi.org/10.1007/s12525-025-00753-3
 [2] Source document: Designing the future of bond markets - Reducing transaction costs.pdf
 [3] Source evidence: Table 2 (meta-requirements) and Table 3 (design objectives), article p. 8-9; Section "Design principles" for DP1-DP5, article p. 16-18; Fig. 6 for the full MR->DO->DP relationship chain, article p. 17.

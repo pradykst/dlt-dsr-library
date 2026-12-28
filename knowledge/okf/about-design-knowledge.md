@@ -1,7 +1,7 @@
 ---
 type: reference
 title: "About design knowledge"
-description: "Defines design knowledge and the five concept types used in this bundle (design principle, design requirement, meta-requirement, design objective, design goal) and how they relate."
+description: "Defines design knowledge and the six concept types used in this bundle (design principle, design requirement, meta-requirement, design objective, design goal, design feature) and how they relate."
 tags:
   - reference
   - design-science-research
@@ -17,7 +17,7 @@ This bundle is a library of **design knowledge**: prescriptive knowledge about *
 
 Each of the 34 source papers follows a DSR process that moves from a problem to a solution and produces one or more of the concept types below. This library captures each such item as its own atomic concept so it can be retrieved, compared, and reused across papers.
 
-## The five concept types
+## The six concept types
 
 The types below are ordered as they typically flow in a DSR project, from problem space to solution space. Papers vary in which subset they use and in their exact terminology; this bundle preserves each paper's own vocabulary as the concept `type`.
 

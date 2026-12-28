@@ -64,4 +64,4 @@ The *output knowledge* of this project is captured as the atomic design-knowledg
 # Citations
 [1] Janne Parkkila, AKM Bahalul Haque, Jaakko Vuolasto, Anastasiia Gurzhii, Sami Hyrynsalmi, Najmul Islam. Designing GDPR Compliant Credential Verification Using Blockchain: A Design Science Research Approach. ECIS 2024 Proceedings. https://aisel.aisnet.org/ecis2024/track16_fintech/track16_fintech/5
 [2] Source document: Designing GDPR Compliant Credential Verification Using Blockchain.pdf
-[3] Source evidence: MR1-MR4 individually stated in Section 3.3.1 (article pp. 5-7); DP1-DP3 individually stated in Section 3.4 (article p. 7); Table 2 (article p. 6) explicitly maps requirement rows to "MR3, DP1 & DP2" (row #10), confirming DP2 also addresses MR3 alongside MR2, in addition to the DP1->MR1/MR3 and DP3->MR4 mappings already present.
+[3] Source evidence: MR1-MR4 individually stated in Section 3.3.1 (article pp. 5-7); DP1-DP3 individually stated in Section 3.4 (article p. 7); Table 2 (article p. 6) explicitly maps requirement rows to "MR3, DP1 & DP2" (row #10), confirming DP2 also addresses MR3 alongside MR2, in addition to the DP1->MR1/MR3 and DP3->MR4 mappings.

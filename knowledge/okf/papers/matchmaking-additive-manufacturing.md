@@ -2,8 +2,8 @@
 type: paper
 title: "Requirements and Design Principles for Blockchain-enabled Matchmaking-Marketplaces in Additive Manufacturing"
 description: "Synthesizing literature, practice and expert interviews, the paper explores 27 mandatory requirements, six optional requirements and formulates 12 design principles for blockchain-enabled B2B matchmaking marketplaces in additive manufacturing, spanning identity, data security, traceability, supply/demand information, interfaces, reputation, matchmaking, agreements, settlement and governance."
-resource: "https://hdl.handle.net/10125/103293"
-authors: "Tobias Koelbel, Marcel Linkenheil"
+resource: "https://hdl.handle.net/10125/103287"
+authors: "Tobias Koelbel, Marcel Linkenheil, Christof Weinhardt"
 year: 2023
 venue: "HICSS 56 (2023)"
 methodology: "Design science research; systematic literature review, practice analysis, and expert interviews (302 codes)."
@@ -22,9 +22,9 @@ timestamp: '2026-07-16T00:00:00+00:00'
 
 # Requirements and Design Principles for Blockchain-enabled Matchmaking-Marketplaces in Additive Manufacturing
 
-**Authors:** Tobias Koelbel, Marcel Linkenheil  
+**Authors:** Tobias Koelbel, Marcel Linkenheil, Christof Weinhardt  
 **Venue:** HICSS 56 (2023)  
-**Link:** https://hdl.handle.net/10125/103293
+**Link:** https://hdl.handle.net/10125/103287
 
 ## Summary
 
@@ -79,6 +79,6 @@ The *output knowledge* of this project is captured as the atomic design-knowledg
 * [Design principle DP12: Interoperability and consortial standards](../design-knowledge/matchmaking-additive-manufacturing-dp12.md) - Design BEMs to support interoperability and free market access to those who follow consortially defined standards and rules.
 
 # Citations
-[1] Tobias Koelbel, Marcel Linkenheil. Requirements and Design Principles for Blockchain-enabled Matchmaking-Marketplaces in Additive Manufacturing. HICSS 56 (2023). https://hdl.handle.net/10125/103293
+[1] Tobias Koelbel, Marcel Linkenheil, Christof Weinhardt. Requirements and Design Principles for Blockchain-enabled Matchmaking-Marketplaces in Additive Manufacturing. HICSS 56 (2023). https://hdl.handle.net/10125/103287
 [2] Source document: Requirements and Design Principles for Blockchain-enabled matchmaking marketplaces.pdf
-[3] Source evidence: MR1-MR12 tabled in Table 3 (article p. 5358, "Synthesizing Description of Design Rationales"), with each MR row explicitly mapped 1:1 to its corresponding DP in the same table row; DP1-DP12 individually stated in Section 4 (article pp. 5356-5360). The paper also enumerates 27 numbered mandatory sub-requirements (e.g., MR1.1-MR1.3) and 6 optional requirements (OR1-OR6) inline in the body text; these finer-grained items are not separately tabled and are represented here at Table 3's own authoritative row granularity (MR1-MR12), consistent with this session's practice of using an authoritative table's own granularity when a paper provides one.
+[3] Source evidence: MR1-MR12 tabled in Table 3 (article p. 5358, "Synthesizing Description of Design Rationales"), with each MR row explicitly mapped 1:1 to its corresponding DP in the same table row; DP1-DP12 individually stated in Section 4 (article pp. 5356-5360). The paper also enumerates 27 numbered mandatory sub-requirements (e.g., MR1.1-MR1.3) and 6 optional requirements (OR1-OR6) inline in the body text; these finer-grained items are not separately tabled and are represented here at Table 3's own authoritative row granularity (MR1-MR12).

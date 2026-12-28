@@ -1,8 +1,9 @@
 "use client";
 
-import { useState } from "react";
+import { useState, type ReactNode } from "react";
 
-export function SourceActions({ markdown, filename }: { markdown: string; filename: string }) {
+export function SourceActions({ markdown, filename, children }: { markdown: string; filename: string; children: ReactNode }) {
+  const [raw, setRaw] = useState(false);
   const [status, setStatus] = useState("");
 
   async function copy() {
@@ -10,7 +11,7 @@ export function SourceActions({ markdown, filename }: { markdown: string; filena
       await navigator.clipboard.writeText(markdown);
       setStatus("Copied");
     } catch {
-      setStatus("Clipboard unavailable. Select the source below to copy it.");
+      setStatus("Clipboard unavailable. Select the text in Raw Markdown to copy it.");
     }
   }
 
@@ -24,10 +25,26 @@ export function SourceActions({ markdown, filename }: { markdown: string; filena
   }
 
   return (
-    <div className="flex flex-wrap items-center gap-4 text-sm text-blue">
-      <button className="underline" type="button" onClick={copy}>Copy Markdown</button>
-      <button className="underline" type="button" onClick={download}>Download Markdown</button>
-      <span role="status" className="text-muted">{status}</span>
+    <div className="min-w-0 [overflow-wrap:anywhere]">
+      <div className="flex flex-wrap items-center gap-4 text-sm text-blue">
+        <div role="group" aria-label="Source view" className="flex rounded-lg border border-line bg-white/70">
+          {["Preview", "Raw Markdown"].map((label, index) => (
+            <button
+              key={label}
+              type="button"
+              aria-pressed={raw === (index === 1)}
+              onClick={() => { setRaw(index === 1); setStatus(""); }}
+              className="rounded-lg px-3 py-2 font-medium hover:underline aria-pressed:bg-blue aria-pressed:text-white"
+            >{label}</button>
+          ))}
+        </div>
+        <button className="underline" type="button" onClick={copy}>Copy Markdown</button>
+        <button className="underline" type="button" onClick={download}>Download Markdown</button>
+        <span role="status" className="text-muted">{status}</span>
+      </div>
+      <div className="mt-4 border border-line bg-white/70 p-4 text-ink">
+        {raw ? <pre className="whitespace-pre-wrap break-words text-sm leading-6">{markdown}</pre> : children}
+      </div>
     </div>
   );
 }

@@ -21,7 +21,7 @@ Modularly structure complex bond-market systems into distinct, interconnected co
 
 ## Source paper
 
-This design principle is proposed by [Designing the future of bond markets: Reducing transaction costs through tokenization](../papers/bond-markets-tokenization-tac.md) (David Cisar, Benjamin Schellinger, Jens-Christian Stoetzer, Vincent Gramlich, Tobias Guggenberger, Nils Urbach, Florian Lennart Weiss, 2025).
+This design principle is proposed by [Designing the future of bond markets: Reducing transaction costs through tokenization](../papers/bond-markets-tokenization-tac.md) (David Cisar, Benjamin Schellinger, Jens-Christian Stoetzer, Nils Urbach, Florian Lennart Weiss, Vincent Gramlich, Tobias Guggenberger, 2025).
 
 ## Addresses
 
@@ -29,6 +29,6 @@ This design principle is proposed by [Designing the future of bond markets: Redu
 * [Design objective DO-2: Reduce complexity (standardized interfaces and consolidated roles as well as responsibilities)](./bond-markets-tokenization-tac-do2.md)
 
 # Citations
-[1] David Cisar, Benjamin Schellinger, Jens-Christian Stoetzer, Vincent Gramlich, Tobias Guggenberger, Nils Urbach, Florian Lennart Weiss. Designing the future of bond markets: Reducing transaction costs through tokenization. Electronic Markets 35:9 (2025). https://doi.org/10.1007/s12525-025-00753-3
+[1] David Cisar, Benjamin Schellinger, Jens-Christian Stoetzer, Nils Urbach, Florian Lennart Weiss, Vincent Gramlich, Tobias Guggenberger. Designing the future of bond markets: Reducing transaction costs through tokenization. Electronic Markets 35:9 (2025). https://doi.org/10.1007/s12525-025-00753-3
 [2] Source document: Designing the future of bond markets - Reducing transaction costs.pdf
 [3] Source evidence: Section "Design Principle 1: Apply modular design of distinctive system components", article p. 16-17; Fig. 6, DO-1/DO-2 -> DP-1.

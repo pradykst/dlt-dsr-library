@@ -21,13 +21,13 @@ Certain use cases require that information propagated and stored on the blockcha
 
 ## Source paper
 
-This design principle is proposed by [How to Develop a GDPR-Compliant Blockchain Solution for Cross-Organizational Workflow Management: Evidence from the German Asylum Procedure](../papers/gdpr-workflow-asylum.md) (Florian Guggenmos, Annette Wenninger, Alexander Rieger, Gilbert Fridgen, Jannik Lockl, 2020).
+This design principle is proposed by [How to Develop a GDPR-Compliant Blockchain Solution for Cross-Organizational Workflow Management: Evidence from the German Asylum Procedure](../papers/gdpr-workflow-asylum.md) (Florian Guggenmos, Jannik Lockl, Alexander Rieger, Annette Wenninger, Gilbert Fridgen, 2020).
 
 ## Addresses
 
 * [Design principle DP1: Do not store personal data on a blockchain](./gdpr-workflow-asylum-dp1.md)
 
 # Citations
-[1] Florian Guggenmos, Annette Wenninger, Alexander Rieger, Gilbert Fridgen, Jannik Lockl. How to Develop a GDPR-Compliant Blockchain Solution for Cross-Organizational Workflow Management: Evidence from the German Asylum Procedure. HICSS 53 (2020). https://hdl.handle.net/10125/64234
+[1] Florian Guggenmos, Jannik Lockl, Alexander Rieger, Annette Wenninger, Gilbert Fridgen. How to Develop a GDPR-Compliant Blockchain Solution for Cross-Organizational Workflow Management: Evidence from the German Asylum Procedure. HICSS 53 (2020). https://hdl.handle.net/10125/64234
 [2] Source document: How to Develop a GDPR-Compliant Blockchain Solution for cross-organizational workflow management.pdf
 [3] Source evidence: Section 5 ("Design principles for GDPR-compliant blockchain design"), "Design Principle 2: If a use case requires that data on the blockchain be attributable to a natural person, use a highly secure off-chain mapping architecture", article p. 4029-4030. Its explicit statement "As Design Principle 1 also applies in these use cases" is the source basis for the Addresses relationship to DP1.

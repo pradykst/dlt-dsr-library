@@ -2,8 +2,8 @@
 type: paper
 title: "Cross-Organizational Workflow Management Using Blockchain Technology - Towards Applicability, Auditability, and Automation"
 description: "The paper derives design objectives for a blockchain-based documentary-workflow (BDW) prototype and implements them on a private Ethereum chain, demonstrating applicability, auditability and automation of a cross-organizational trade process."
-resource: "https://hdl.handle.net/10125/50503"
-authors: "Gilbert Fridgen, Nils Urbach, Sven Radszuwill, Lena Utz"
+resource: "https://aisel.aisnet.org/hicss-51/in/blockchain/6/"
+authors: "Gilbert Fridgen, Sven Radszuwill, Nils Urbach, Lena Utz"
 year: 2018
 venue: "HICSS 51 (2018)"
 methodology: "Design science research; case-based derivation of design objectives; private Ethereum prototype."
@@ -22,9 +22,9 @@ timestamp: '2026-07-16T00:00:00+00:00'
 
 # Cross-Organizational Workflow Management Using Blockchain Technology - Towards Applicability, Auditability, and Automation
 
-**Authors:** Gilbert Fridgen, Nils Urbach, Sven Radszuwill, Lena Utz  
+**Authors:** Gilbert Fridgen, Sven Radszuwill, Nils Urbach, Lena Utz  
 **Venue:** HICSS 51 (2018)  
-**Link:** https://hdl.handle.net/10125/50503
+**Link:** https://aisel.aisnet.org/hicss-51/in/blockchain/6/
 
 ## Summary
 
@@ -47,7 +47,7 @@ The six core dimensions of this DSR project, following the [DSR grid](../about-t
 * **Research process.** Design science research: case-based derivation of design objectives from areas of improvement, followed by a private-Ethereum prototype.
 * **Key concepts.** Cross-organizational workflow management, blockchain, applicability, auditability, automation.
 * **Solution description.** A blockchain documentary-workflow (BDW) prototype implemented on a private Ethereum chain. Solution-space representation: Instantiation (prototype) driven by design objectives (model / nascent design knowledge).
-* **Output knowledge.** Nine design objectives for the blockchain documentary-workflow prototype.
+* **Output knowledge.** Table 3 lists ten design objectives for the blockchain documentary-workflow prototype (DO1a, DO1b and DO2 through DO9), derived from the nine areas of improvement in Table 2.
 
 The *output knowledge* of this project is captured as the atomic design-knowledge concepts listed below.
 
@@ -65,5 +65,5 @@ The *output knowledge* of this project is captured as the atomic design-knowledg
 * [Design objective DO9: Lower Costs](../design-knowledge/cross-org-workflow-objectives-do9.md) - Overall, the BDW safes costs.
 
 # Citations
-[1] Gilbert Fridgen, Nils Urbach, Sven Radszuwill, Lena Utz. Cross-Organizational Workflow Management Using Blockchain Technology - Towards Applicability, Auditability, and Automation. HICSS 51 (2018). https://hdl.handle.net/10125/50503
+[1] Gilbert Fridgen, Sven Radszuwill, Nils Urbach, Lena Utz. Cross-Organizational Workflow Management Using Blockchain Technology - Towards Applicability, Auditability, and Automation. HICSS 51 (2018). https://aisel.aisnet.org/hicss-51/in/blockchain/6/
 [2] Source document: Cross-Organizational Workflow Management Using Blockchain Technology (only objectives).pdf

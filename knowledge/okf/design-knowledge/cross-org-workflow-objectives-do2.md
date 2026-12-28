@@ -2,7 +2,7 @@
 type: design-objective
 title: "DO2 - Automate manual document checking"
 description: "For the banks, the manual document check is avoided by the use of smart contracts."
-resource: "https://hdl.handle.net/10125/50503"
+resource: "https://aisel.aisnet.org/hicss-51/in/blockchain/6/"
 source_paper: "Cross-Organizational Workflow Management Using Blockchain Technology - Towards Applicability, Auditability, and Automation"
 label: "DO2"
 tags:
@@ -21,9 +21,9 @@ For the banks, the manual document check is avoided by the use of smart contract
 
 ## Source paper
 
-This design objective is proposed by [Cross-Organizational Workflow Management Using Blockchain Technology - Towards Applicability, Auditability, and Automation](../papers/cross-org-workflow-objectives.md) (Gilbert Fridgen, Nils Urbach, Sven Radszuwill, Lena Utz, 2018).
+This design objective is proposed by [Cross-Organizational Workflow Management Using Blockchain Technology - Towards Applicability, Auditability, and Automation](../papers/cross-org-workflow-objectives.md) (Gilbert Fridgen, Sven Radszuwill, Nils Urbach, Lena Utz, 2018).
 
 # Citations
-[1] Gilbert Fridgen, Nils Urbach, Sven Radszuwill, Lena Utz. Cross-Organizational Workflow Management Using Blockchain Technology - Towards Applicability, Auditability, and Automation. HICSS 51 (2018). https://hdl.handle.net/10125/50503
+[1] Gilbert Fridgen, Sven Radszuwill, Nils Urbach, Lena Utz. Cross-Organizational Workflow Management Using Blockchain Technology - Towards Applicability, Auditability, and Automation. HICSS 51 (2018). https://aisel.aisnet.org/hicss-51/in/blockchain/6/
 [2] Source document: Cross-Organizational Workflow Management Using Blockchain Technology (only objectives).pdf
 [3] Source evidence: Table 3 ("Design objectives for the Blockchain prototype"), row DO2, article p. 3512.

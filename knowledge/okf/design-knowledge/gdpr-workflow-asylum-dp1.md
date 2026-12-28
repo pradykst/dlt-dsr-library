@@ -21,9 +21,9 @@ Blockchain's paradigm of tamper-resistant storage jars profoundly with the right
 
 ## Source paper
 
-This design principle is proposed by [How to Develop a GDPR-Compliant Blockchain Solution for Cross-Organizational Workflow Management: Evidence from the German Asylum Procedure](../papers/gdpr-workflow-asylum.md) (Florian Guggenmos, Annette Wenninger, Alexander Rieger, Gilbert Fridgen, Jannik Lockl, 2020).
+This design principle is proposed by [How to Develop a GDPR-Compliant Blockchain Solution for Cross-Organizational Workflow Management: Evidence from the German Asylum Procedure](../papers/gdpr-workflow-asylum.md) (Florian Guggenmos, Jannik Lockl, Alexander Rieger, Annette Wenninger, Gilbert Fridgen, 2020).
 
 # Citations
-[1] Florian Guggenmos, Annette Wenninger, Alexander Rieger, Gilbert Fridgen, Jannik Lockl. How to Develop a GDPR-Compliant Blockchain Solution for Cross-Organizational Workflow Management: Evidence from the German Asylum Procedure. HICSS 53 (2020). https://hdl.handle.net/10125/64234
+[1] Florian Guggenmos, Jannik Lockl, Alexander Rieger, Annette Wenninger, Gilbert Fridgen. How to Develop a GDPR-Compliant Blockchain Solution for Cross-Organizational Workflow Management: Evidence from the German Asylum Procedure. HICSS 53 (2020). https://hdl.handle.net/10125/64234
 [2] Source document: How to Develop a GDPR-Compliant Blockchain Solution for cross-organizational workflow management.pdf
 [3] Source evidence: Section 5 ("Design principles for GDPR-compliant blockchain design"), "Design Principle 1: Do not store personal data on a blockchain", article p. 4029.

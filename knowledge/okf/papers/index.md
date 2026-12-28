@@ -1,6 +1,6 @@
 # Papers
 
-The 34 papers in this design-knowledge library, grouped by application domain. Each paper concept links to the atomic design-knowledge concepts (design principles, requirements, meta-requirements, objectives and goals) it contributes.
+The 34 papers in this design-knowledge library, grouped by application domain. Each paper concept links to the atomic design-knowledge concepts (design principles, requirements, meta-requirements, objectives, goals and features) it contributes.
 
 ## Finance, bonds & tokenized securities
 
@@ -33,7 +33,7 @@ The 34 papers in this design-knowledge library, grouped by application domain. E
 
 ## Marketplaces & platforms
 
-* [Blockchain-based digital rights management systems: Design principles for the music industry](drm-music-industry.md) - Raffaele Fabio Ciriello et al., 2023; 6 design-knowledge item(s).
+* [Blockchain-based digital rights management systems: Design principles for the music industry](drm-music-industry.md) - Raffaele Fabio Ciriello et al., 2023; 10 design-knowledge item(s).
 * [Certified data chats for future used car markets](certified-data-chats-used-cars.md) - Andreas Engelmann et al., 2024; 6 design-knowledge item(s).
 * [Designing a fair and inclusive digital asset-based name-image-likeness marketplace](nil-marketplace-fair-inclusive.md) - Arthur Carvalho et al., 2026; 10 design-knowledge item(s).
 * [Developing Blockchain-enabled Marketplace Interfaces: A Design Science Research Study](bemi-marketplace-interfaces.md) - Tobias Koelbel et al., 2023; 34 design-knowledge item(s).
@@ -42,7 +42,7 @@ The 34 papers in this design-knowledge library, grouped by application domain. E
 
 ## Healthcare, IoT & sensor data
 
-* [Blockchain for the IoT: Privacy-Preserving Protection of Sensor Data](blockchain-iot-sensor-data.md) - Mathieu Chanson et al., 2019; 8 design-knowledge item(s).
+* [Blockchain for the IoT: Privacy-Preserving Protection of Sensor Data](blockchain-iot-sensor-data.md) - Mathieu Chanson et al., 2019; 17 design-knowledge item(s).
 * [Blockchain innovation for consent self-management in health information exchanges](consent-self-management-hie.md) - Chad Anderson et al., 2023; 15 design-knowledge item(s).
 
 ## Trust, incentives & other domains
@@ -50,9 +50,9 @@ The 34 papers in this design-knowledge library, grouped by application domain. E
 * [An Architecture Using Payment Channel Networks for Blockchain-based Wi-Fi Sharing](wifi-sharing-payment-channels.md) - Christian Janiesch et al., 2023; 24 design-knowledge item(s).
 * [And No One Gets the Short End of the Stick: A Blockchain-Based Approach to Solving the Two-Sided Opportunism Problem in Interorganizational Information Sharing](short-end-opportunism-sharing.md) - Lukas Florian Bossler et al., 2025; 5 design-knowledge item(s).
 * [Blockchain to Rule the Waves - Nascent Design Principles for Reducing Risk and Uncertainty in Decentralized Environments](rule-the-waves-shipping.md) - Kristoffer Nærland et al., 2017; 4 design-knowledge item(s).
-* [Blockchain-based token system for incentivizing peer review: A design science approach](peer-review-token-incentives.md) - Chad Anderson et al., 2025; 3 design-knowledge item(s).
+* [Blockchain-based token system for incentivizing peer review: A design science approach](peer-review-token-incentives.md) - Chad Anderson et al., 2025; 6 design-knowledge item(s).
 * [Cross-Organizational Workflow Management Using Blockchain Technology - Towards Applicability, Auditability, and Automation](cross-org-workflow-objectives.md) - Gilbert Fridgen et al., 2018; 10 design-knowledge item(s).
 * [Designing trust-enabling blockchain systems for the inter-organizational exchange of capacity](trust-enabling-capacity-exchange.md) - Nick Grosse et al., 2024; 39 design-knowledge item(s).
 * [From ambivalence to trust: Using blockchain in customer loyalty programs](ambivalence-trust-loyalty.md) - Manuel Utz et al., 2023; 24 design-knowledge item(s).
-* [From Dissonance to Dialogue: A Token-Based Approach to Bridge the Gap Between Manufacturers and Customers](dissonance-dialogue-recall.md) - Norman Pytel et al., 2024; 11 design-knowledge item(s).
+* [From Dissonance to Dialogue: A Token-Based Approach to Bridge the Gap Between Manufacturers and Customers](dissonance-dialogue-recall.md) - Norman Pytel et al., 2024; 19 design-knowledge item(s).
 * [Unchaining Social Businesses - Blockchain as the Basic Technology of a Crowdlending Platform](unchaining-social-crowdlending.md) - Andre Schweizer et al., 2017; 17 design-knowledge item(s).

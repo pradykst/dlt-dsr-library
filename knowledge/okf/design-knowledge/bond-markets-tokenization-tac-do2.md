@@ -21,7 +21,7 @@ Since the conventional securities landscape is quite complex, the number of sepa
 
 ## Source paper
 
-This design objective is proposed by [Designing the future of bond markets: Reducing transaction costs through tokenization](../papers/bond-markets-tokenization-tac.md) (David Cisar, Benjamin Schellinger, Jens-Christian Stoetzer, Vincent Gramlich, Tobias Guggenberger, Nils Urbach, Florian Lennart Weiss, 2025).
+This design objective is proposed by [Designing the future of bond markets: Reducing transaction costs through tokenization](../papers/bond-markets-tokenization-tac.md) (David Cisar, Benjamin Schellinger, Jens-Christian Stoetzer, Nils Urbach, Florian Lennart Weiss, Vincent Gramlich, Tobias Guggenberger, 2025).
 
 ## Addresses
 
@@ -30,6 +30,6 @@ This design objective is proposed by [Designing the future of bond markets: Redu
 * [Meta-requirement MR-4: Reduce dependency on CSDs](./bond-markets-tokenization-tac-mr4.md)
 
 # Citations
-[1] David Cisar, Benjamin Schellinger, Jens-Christian Stoetzer, Vincent Gramlich, Tobias Guggenberger, Nils Urbach, Florian Lennart Weiss. Designing the future of bond markets: Reducing transaction costs through tokenization. Electronic Markets 35:9 (2025). https://doi.org/10.1007/s12525-025-00753-3
+[1] David Cisar, Benjamin Schellinger, Jens-Christian Stoetzer, Nils Urbach, Florian Lennart Weiss, Vincent Gramlich, Tobias Guggenberger. Designing the future of bond markets: Reducing transaction costs through tokenization. Electronic Markets 35:9 (2025). https://doi.org/10.1007/s12525-025-00753-3
 [2] Source document: Designing the future of bond markets - Reducing transaction costs.pdf
 [3] Source evidence: Table 3 ("List of DOs"), TAC dimension: frequency, article p. 9; Fig. 6, MR-2/MR-3/MR-4 -> DO-2.

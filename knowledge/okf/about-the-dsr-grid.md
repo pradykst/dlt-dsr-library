@@ -1,7 +1,7 @@
 ---
 type: reference
 title: "About the DSR grid"
-description: "Explains the DSR grid (vom Brocke & Maedche 2019) and its six core dimensions, which describe each paper concept in this bundle in a standardized way."
+description: "Explains the DSR grid (vom Brocke & Maedche 2019) and its six core dimensions, which provide a common structure for comparing studies."
 tags:
   - reference
   - design-science-research
@@ -13,7 +13,7 @@ timestamp: '2026-07-16T00:00:00+00:00'
 
 # About the DSR grid
 
-Every paper concept in this bundle carries a **DSR grid** section that describes the study along six standardized dimensions. The DSR grid was proposed by Jan vom Brocke and Alexander Maedche in "The DSR grid: six core dimensions for effectively planning and communicating design science research projects" (*Electronic Markets*, 2019). It is a compact framework for capturing a Design Science Research (DSR) project on a single page, so that projects can be planned, communicated and - as here - compared with one another.
+All 34 paper records have a **DSR grid** section with six standardized dimensions. The DSR grid was proposed by Jan vom Brocke and Alexander Maedche in "The DSR grid: six core dimensions for effectively planning and communicating design science research projects" (*Electronic Markets*, 2019). It is a compact framework for capturing a Design Science Research (DSR) project on a single page, so that projects can be planned, communicated and - as here - compared with one another.
 
 A DSR project moves between a *problem space* and a *solution space*, drawing on prior knowledge and producing new design knowledge. The grid arranges six equally important, rearrangeable dimensions that together capture this movement:
 

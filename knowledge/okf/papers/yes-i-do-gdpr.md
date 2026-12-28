@@ -61,4 +61,4 @@ The *output knowledge* of this project is captured as the atomic design-knowledg
 # Citations
 [1] Benjamin Schellinger, Fabiane Voelter, Nils Urbach, Johannes Sedlmeir. Yes, I Do: Marrying Blockchain Applications with GDPR. HICSS 55 (2022). https://hdl.handle.net/10125/79900
 [2] Source document: Yes, I Do - Marrying Blockchain Applications with GDPR.pdf
-[3] Source evidence: Section 6 ("Discussion and conclusion"), article p. 4638, for DP1-DP4 (already correctly represented in the corpus; corrected resource URI to match the PDF's own printed header "URI: https://hdl.handle.net/10125/79900", article p. 4631, which previously read 79760).
+[3] Source evidence: Section 6 ("Discussion and conclusion"), article p. 4638, for DP1-DP4 (publication URI printed on article p. 4631).

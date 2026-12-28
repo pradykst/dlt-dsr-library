@@ -10,6 +10,7 @@ import {
 export interface MarkdownDocumentProps {
   markdown: string;
   sourceFilePath: string;
+  resolveHref?: (url: string) => string;
   className?: string;
 }
 
@@ -130,6 +131,7 @@ const markdownComponents: Components = {
 export function MarkdownDocument({
   markdown,
   sourceFilePath,
+  resolveHref,
   className = "",
 }: MarkdownDocumentProps) {
   return (
@@ -142,7 +144,7 @@ export function MarkdownDocument({
           if (key !== "href") {
             return "";
           }
-          return resolveOkfMarkdownHref(url, sourceFilePath)?.href ?? "";
+          return resolveHref ? resolveHref(url) : resolveOkfMarkdownHref(url, sourceFilePath)?.href ?? "";
         }}
       >
         {markdown}

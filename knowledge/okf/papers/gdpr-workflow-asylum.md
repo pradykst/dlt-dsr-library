@@ -3,7 +3,7 @@ type: paper
 title: "How to Develop a GDPR-Compliant Blockchain Solution for Cross-Organizational Workflow Management: Evidence from the German Asylum Procedure"
 description: "Drawing on the German Federal Office for Migration and Refugees (BAMF) case, the paper presents two actionable design principles for GDPR-compliant blockchain solutions in cross-organizational workflow management: do not store personal data on a blockchain, and, where attribution is required, use a highly secure off-chain mapping architecture."
 resource: "https://hdl.handle.net/10125/64234"
-authors: "Florian Guggenmos, Annette Wenninger, Alexander Rieger, Gilbert Fridgen, Jannik Lockl"
+authors: "Florian Guggenmos, Jannik Lockl, Alexander Rieger, Annette Wenninger, Gilbert Fridgen"
 year: 2020
 venue: "HICSS 53 (2020)"
 methodology: "Participatory action research: three AR cycles (privacy-sensitive prototype design; detailed GDPR-compliance analysis; design of a GDPR-compliant three-layer architecture) conducted with the German Federal Office for Migration and Refugees (BAMF); derivation of two tentative design principles."
@@ -22,7 +22,7 @@ timestamp: '2026-07-16T00:00:00+00:00'
 
 # How to Develop a GDPR-Compliant Blockchain Solution for Cross-Organizational Workflow Management: Evidence from the German Asylum Procedure
 
-**Authors:** Florian Guggenmos, Annette Wenninger, Alexander Rieger, Gilbert Fridgen, Jannik Lockl  
+**Authors:** Florian Guggenmos, Jannik Lockl, Alexander Rieger, Annette Wenninger, Gilbert Fridgen  
 **Venue:** HICSS 53 (2020)  
 **Link:** https://hdl.handle.net/10125/64234
 
@@ -57,6 +57,6 @@ The *output knowledge* of this project is captured as the atomic design-knowledg
 * [Design principle DP2: Use a highly secure off-chain mapping architecture for attribution](../design-knowledge/gdpr-workflow-asylum-dp2.md) - If a use case requires that data on the blockchain be attributable to a natural person, use a highly secure off-chain mapping architecture.
 
 # Citations
-[1] Florian Guggenmos, Annette Wenninger, Alexander Rieger, Gilbert Fridgen, Jannik Lockl. How to Develop a GDPR-Compliant Blockchain Solution for Cross-Organizational Workflow Management: Evidence from the German Asylum Procedure. HICSS 53 (2020). https://hdl.handle.net/10125/64234
+[1] Florian Guggenmos, Jannik Lockl, Alexander Rieger, Annette Wenninger, Gilbert Fridgen. How to Develop a GDPR-Compliant Blockchain Solution for Cross-Organizational Workflow Management: Evidence from the German Asylum Procedure. HICSS 53 (2020). https://hdl.handle.net/10125/64234
 [2] Source document: How to Develop a GDPR-Compliant Blockchain Solution for cross-organizational workflow management.pdf
 [3] Source evidence: Section 5 ("Design principles for GDPR-compliant blockchain design"), Design Principle 1 and Design Principle 2, article p. 4029-4030.

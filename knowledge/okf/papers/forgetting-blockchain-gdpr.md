@@ -65,6 +65,19 @@ The authors identify four limitations. First, the approach cannot enforce networ
 
 The authors call for further work on: new smart-contract best practices and monitoring/auditing approaches for blockchains that forget, since historical information is no longer available; extending block-deletion techniques to address scaling issues on public blockchains, where growing data volume is itself becoming infeasible to store indefinitely; and building a stronger body of reference material on smart-contract use cases and capabilities generally.
 
+## DSR grid
+
+The six core dimensions of this DSR project, following the [DSR grid](../about-the-dsr-grid.md) (vom Brocke & Maedche, 2019):
+
+* **Problem description.** An immutable transaction history can conflict with the GDPR right to erasure. Giving a trusted intermediary the power to edit the chain compromises decentralization.
+* **Input knowledge.** The authors draw on GDPR erasure requirements, blockchain architecture, Ethereum state pruning, weak subjectivity and existing approaches to deleting blockchain data.
+* **Research process.** Following design science research, the authors identified the problem, defined the prototype objective and requirements, built the prototype, demonstrated it to three financial-services experts and evaluated it against the requirements and expert feedback.
+* **Key concepts.** Blockchain immutability, right to erasure, state pruning, transaction deletion, decentralization and node synchronization.
+* **Solution description.** A modified Parity client combines Ethereum state pruning with deletion of historical block data after a configurable retention period. The prototype preserves the current state needed to execute smart contracts.
+* **Output knowledge.** The working prototype illustrates how to delete transactions in a restricted network. The authors discuss limits on preventing private backups, storing information that must persist in application state, synchronizing nodes from a recent trusted block and choosing a retention period that tolerates downtime. This guidance does not establish full GDPR compliance.
+
+The atomic records below represent the objective and six requirements in Section 4.2. The remaining guidance is narrative.
+
 ## Design knowledge
 
 Section 4.2 formally defines one prototype objective and explicitly enumerates six requirements that the prototype needs to fulfil:

@@ -21,9 +21,9 @@ Although the clearing and settlement processes have been improved and standardiz
 
 ## Source paper
 
-This meta-requirement is proposed by [Designing the future of bond markets: Reducing transaction costs through tokenization](../papers/bond-markets-tokenization-tac.md) (David Cisar, Benjamin Schellinger, Jens-Christian Stoetzer, Vincent Gramlich, Tobias Guggenberger, Nils Urbach, Florian Lennart Weiss, 2025).
+This meta-requirement is proposed by [Designing the future of bond markets: Reducing transaction costs through tokenization](../papers/bond-markets-tokenization-tac.md) (David Cisar, Benjamin Schellinger, Jens-Christian Stoetzer, Nils Urbach, Florian Lennart Weiss, Vincent Gramlich, Tobias Guggenberger, 2025).
 
 # Citations
-[1] David Cisar, Benjamin Schellinger, Jens-Christian Stoetzer, Vincent Gramlich, Tobias Guggenberger, Nils Urbach, Florian Lennart Weiss. Designing the future of bond markets: Reducing transaction costs through tokenization. Electronic Markets 35:9 (2025). https://doi.org/10.1007/s12525-025-00753-3
+[1] David Cisar, Benjamin Schellinger, Jens-Christian Stoetzer, Nils Urbach, Florian Lennart Weiss, Vincent Gramlich, Tobias Guggenberger. Designing the future of bond markets: Reducing transaction costs through tokenization. Electronic Markets 35:9 (2025). https://doi.org/10.1007/s12525-025-00753-3
 [2] Source document: Designing the future of bond markets - Reducing transaction costs.pdf
 [3] Source evidence: Table 2 ("List of identified meta-requirements"), TAC dimension: frequency, article p. 8.
